@@ -1,0 +1,17 @@
+#cloud-config
+
+package_update: true
+package_upgrade: true
+
+packages:
+  - curl
+  - wget
+  - git
+  - htop
+
+runcmd:
+  - |
+    SYSINFO_VERSION="${sysinfo_version}"
+    curl -Lo /usr/local/bin/sysinfo \
+      "https://github.com/zemation/sysinfo/releases/download/$${SYSINFO_VERSION}/sysinfo-linux-amd64"
+    chmod +x /usr/local/bin/sysinfo

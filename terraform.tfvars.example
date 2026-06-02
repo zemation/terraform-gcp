@@ -1,0 +1,7 @@
+project_id          = "your-gcp-project-id"
+project_name        = "zemation"
+region              = "us-east1"
+machine_type        = "e2-micro"
+ssh_user            = "ubuntu"
+ssh_public_key_path = "~/.ssh/id_rsa.pub"
+sysinfo_version     = "v1.1.0"
